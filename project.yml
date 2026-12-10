@@ -23,8 +23,9 @@ targets:
     sources:
       - path: iOS
       - path: Shared
-    info:
-      path: iOS/Info.plist
+    configFiles:
+      Debug: Config/Secrets.xcconfig
+      Release: Config/Secrets.xcconfig
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.sebastianmartinez.gmapwatchnav
@@ -44,8 +45,9 @@ targets:
     sources:
       - path: Watch
       - path: Shared
-    info:
-      path: Watch/Info.plist
+    configFiles:
+      Debug: Config/Secrets.xcconfig
+      Release: Config/Secrets.xcconfig
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.sebastianmartinez.gmapwatchnav.watchkitapp
