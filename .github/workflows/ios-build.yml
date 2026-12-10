@@ -1301,7 +1301,7 @@ jobs:
           IPA_PATH: build/${{ steps.params.outputs.build_id }}.ipa
           IOS_BUNDLE_ID: com.sebastianmartinez.gmapwatchnav
           WATCH_BUNDLE_ID: com.sebastianmartinez.gmapwatchnav.watchkitapp
-          REQUIRE_SIGNING: ${{ inputs.use_signing }}
+          REQUIRE_SIGNING: ${{ steps.params.outputs.use_signing }}
         run: |
           set -e
           args=(
