@@ -1296,6 +1296,25 @@ jobs:
             echo "Created unsigned IPA: build/$BUILD_ID.ipa"
           fi
 
+      - name: Verify embedded Watch app in IPA
+        env:
+          IPA_PATH: build/${{ steps.params.outputs.build_id }}.ipa
+          IOS_BUNDLE_ID: com.sebastianmartinez.gmapwatchnav
+          WATCH_BUNDLE_ID: com.sebastianmartinez.gmapwatchnav.watchkitapp
+          REQUIRE_SIGNING: ${{ inputs.use_signing }}
+        run: |
+          set -e
+          args=(
+            --ipa "$IPA_PATH"
+            --ios-bundle-id "$IOS_BUNDLE_ID"
+            --watch-bundle-id "$WATCH_BUNDLE_ID"
+            --builder-config builder.json
+          )
+          if [ "$REQUIRE_SIGNING" = "true" ]; then
+            args+=(--require-signing)
+          fi
+          python3 scripts/verify-watch-ipa.py "${args[@]}"
+
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v7
         with:
