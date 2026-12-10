@@ -1,0 +1,19 @@
+# Xcode & XcodeGen
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+build/
+dist/
+
+# Secrets (NUNCA versionar)
+Config/Secrets.xcconfig
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# SwiftPM
+.build/
+.swiftpm/

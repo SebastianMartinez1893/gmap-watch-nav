@@ -1,0 +1,24 @@
+{
+  "project": "GMapWatchNav",
+  "platform": "ios",
+  "github": {
+    "owner": "SebastianMartinez1893",
+    "repo": "gmap-watch-nav"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {
+    "scheme": "GMapWatchNav",
+    "bundleId": "com.sebastianmartinez.gmapwatchnav",
+    "extensions": [
+      "com.sebastianmartinez.gmapwatchnav.watchkitapp"
+    ]
+  },
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
