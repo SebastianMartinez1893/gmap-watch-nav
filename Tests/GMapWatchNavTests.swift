@@ -20,7 +20,7 @@ final class GMapWatchNavTests: XCTestCase {
             destinationName: "Parque de la 93, Bogotá",
             origin: Coordinate(latitude: 4.6097, longitude: -74.0817),
             destination: Coordinate(latitude: 4.6767, longitude: -74.0483),
-            distanceMeters: 9450,
+            distanceMeters: 9460,
             durationSeconds: 1620,
             staticDurationSeconds: 1200,
             polylinePoints: [

@@ -37,8 +37,7 @@ public struct GMapWatchNavShortcuts: AppShortcutsProvider {
             intent: NavigateWithGoogleIntent(),
             phrases: [
                 "Navegar con Google en \(.applicationName)",
-                "Ir a \(\.$destination) con \(.applicationName)",
-                "Navegar a \(\.$destination) con Google en \(.applicationName)"
+                "Iniciar ruta en \(.applicationName)"
             ],
             shortTitle: "Navegar con Google",
             systemImageName: "map.fill"

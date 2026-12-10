@@ -295,7 +295,7 @@ jobs:
           SIM_ID=$(xcrun simctl list devices available iPhone -j | jq -r '[.devices[] | .[] | select(.isAvailable == true) | .udid][0] // empty')
           if [ -n "$SIM_ID" ]; then
             echo "Running unit tests on simulator $SIM_ID"
-            xcodebuild test -project GMapWatchNav.xcodeproj -scheme GMapWatchNav -destination "platform=iOS Simulator,id=$SIM_ID" -only-testing:GMapWatchNavTests
+            xcodebuild test -project GMapWatchNav.xcodeproj -scheme GMapWatchNav -destination "platform=iOS Simulator,id=$SIM_ID" -only-testing:GMapWatchNavTests CODE_SIGNING_ALLOWED=NO
           else
             echo "::warning::No available iPhone simulator found; skipping unit tests."
           fi
